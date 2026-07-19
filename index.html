@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Guddu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambience" id="ambience"></div>
+
+<audio id="music" loop>
+    <source src="happybirthday.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="progress" id="progress"></div>
+
+<div class="app">
+
+  <section class="slide active" data-index="0">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <div class="script" style="font-size:2.4rem;">Hey Guddu Donn 🎀</div>
+      <h1 class="slide-title">I made something special for you Sweetu...🤧💝</h1>
+      <div class="gift">🎁</div>
+      <button class="pill" id="gift" onclick="next()">Click to open</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="1">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">Toh ek chote or pyaare se surprise ke liye ready ho? 👀</h1>
+      <div class="btn-stack">
+        <div class="btn-row">
+          <button class="pill" onclick="next()">Yes ❤️</button>
+          <button class="pill" onclick="next()">Of Course 😍</button>
+        </div>
+        <button class="pill" id="noBtn">No 😂</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-index="2">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">Do you even realize how ridiculously cute you are?</h1>
+      <div class="btn-stack">
+        <div class="btn-row">
+          <button class="pill" onclick="next()">A Little 😒</button>
+          <button class="pill" onclick="next()">A Lot 😍</button>
+        </div>
+        <button class="pill" onclick="next()">Infinite ∞</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-index="3">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">Do you remember our first chat? 💬</h1>
+      <div class="photo-slot chat-slot" id="slotChat1" style="background-image:url('images/firstchat.jpeg')"></div>
+      <p class="chat-caption">From a simple first conversation to becoming this close... it's crazy how one small moment can turn into such a special and unforgettable friendship ❤️</p>
+      <button class="pill" onclick="next()">Next</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="4">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">and this one Sardaar jii? 💬</h1>
+      <div class="photo-slot chat-slot" id="slotChat2" style="background-image:url('images/bestmemory.jpeg')"></div>
+      <p class="chat-caption"> Definetly it's one of our best memories together. I still smile when I remember this conversation 💬❤️<br>yaad h sardaar jiii??? simple, funny, unforgettable.</p>
+      <button class="pill" onclick="next()">Next</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="5">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">Do u know what makes you this much special?</h1>
+      <button class="pill" onclick="next()">Click to know</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="6">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title">Bhole chature khaane ke baad wali aapki smile 😋🤭</h1>
+      <div class="photo-slot" id="slotMain" style="background-image:url('images/hersmile.jpeg')"></div>
+      <button class="pill" onclick="next()">Next</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="7">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <div style="color:var(--script); font-weight:700; font-size:1.3rem;"> WAIT... WAIT... WAIT... </div>
+      <h1 class="slide-title">Isn't today someone very special's birthday? 🎂</h1>
+      <button class="pill" onclick="next()">Who? 👀</button>
+    </div>
+  </section>
+
+  <section class="slide" data-index="8">
+    <div class="scallop-top"></div><div class="scallop-bottom"></div>
+    <div class="hang-hearts"></div>
+    <div class="corner-hearts"></div>
+    <div class="content">
+      <h1 class="slide-title" style="font-size:1.6rem;"> OFC IT'S YOU, MY SARDAAR JI❤️</h1>
+      <div class="letter">
+        <p>Happiest Birthday, Guddu Don🎂</p>
+        <p>Today is all about you — your smile, your laugh, and the amazing person you are.</p>
+        <p>Thank you for being such a sweet friend and making every convo better.</p>
+        <p>Hope this year brings you everything you're chasing — success, fun, and endless good memories.</p>
+        <p>Keep being you. LOTS OF LOVE❤️</p>
+        <p>Happy 20th, once again ✨🎉</p>
+      </div>
+      <div class="heart-mosaic" id="heartMosaic"></div>
+      <footer class="final-note"> toh Kaisa laga mera chota sa present Diksaawww??🤧😭💖</footer>
+      <button class="pill" onclick="restart()">Replay ↺</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
